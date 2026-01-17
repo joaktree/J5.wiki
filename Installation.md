@@ -4,3 +4,11 @@ The Joaktree package is installed with the system>install function of Joomla. Th
 - Open the GitHub repository at https://github.com/joaktree/J5
 - Look for the “Releases” tab on the right and click on the release that is labeled “Latest”. (Version 2.5.0 at the time of writing)
 - Under “Assets” click on the current J5-x.x.xx.zip file to download it.
+
+2. Log in to your Joomla website’s administrator page and from the menu select the System page.
+
+3. In the Install section of the System page select Extensions.
+
+4. On the Manage Extensions page select the first tab “Upload Package File”.
+
+5. You can drag and drop your Joaktree zip file into the upload area, or you can browse to find the Joaktree zip file on your computer.
