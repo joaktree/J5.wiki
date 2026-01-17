@@ -15,4 +15,6 @@ The Joaktree package is installed with the system>install function of Joomla. Th
 
 Congratulations! You have successfully installed Joaktree on your Joomla website!
 
-<img width="500" height="442" alt="image" src="https://github.com/user-attachments/assets/b0969c41-4c67-4730-92a8-26ce976becd0" />
+The Joaktree Component now appears in the Admin panel “Components” list…
+
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/b0969c41-4c67-4730-92a8-26ce976becd0" />
