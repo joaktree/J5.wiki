@@ -12,3 +12,5 @@ The Joaktree package is installed with the system>install function of Joomla. Th
 4. On the Manage Extensions page select the first tab “Upload Package File”.
 
 5. You can drag and drop your Joaktree zip file into the upload area, or you can browse to find the Joaktree zip file on your computer.
+
+Congratulations! You have successfully installed Joaktree on your Joomla website!
