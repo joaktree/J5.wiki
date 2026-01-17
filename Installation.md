@@ -18,3 +18,5 @@ Congratulations! You have successfully installed Joaktree on your Joomla website
 The Joaktree Component now appears in the Admin panel “Components” list…
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/b0969c41-4c67-4730-92a8-26ce976becd0" />
+
+As newer versions of Joaktree are made ready for release they will show up as available extension updates in the Joomla Home Dashboard.
