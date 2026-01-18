@@ -15,4 +15,4 @@ All screenshots were taken using the default Joomla templates:
 - Site Template: Cassiopeia
 - Administrator Template: Atum
 
-Jayson Dayman
+This wiki has been created from Jayson Dayman's Joaktree documentation.
