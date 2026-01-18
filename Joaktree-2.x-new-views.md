@@ -10,3 +10,8 @@ In Joaktree 2.4 and more, 2 new views have been introduced :
 Interactive family tree view is called via a Joomla! menu : 
 
 <img width="auto" height="500" alt="joaktree-interactive-menu" src="https://github.com/user-attachments/assets/305288b9-cabf-4352-b8ec-c18fa7c73b17" />
+
+
+After selecting <b>Joaktree Interactive Family Tree</b> in the menu types list, click on <b>Basic parameters for Joaktree</b> tab to see its options: 
+
+<img width="auto" height="400" alt="joaktree-interactive-options" src="https://github.com/user-attachments/assets/6ca91fff-a6a8-41d3-94ee-a7cb893d8cd0" />
