@@ -5,6 +5,15 @@ In Joaktree 2.4 and more, 2 new views have been introduced :
 
 ## Isotope View
 
+Isotope view displays tree information that you may sort, filter.
+
+Isotope view is called via a Joomla! menu : 
+
+
+<img width="auto" height="500" alt="joaktree-iso-menu" src="https://github.com/user-attachments/assets/511e393a-187b-413c-bf74-c0b6b2923677" />
+
+See [Isotope view demo](https://www.conseilgouz.com/joaktree-iso)
+
 ## Interactive family tree view
 
 Interactive family tree view is called via a Joomla! menu : 
@@ -15,3 +24,5 @@ Interactive family tree view is called via a Joomla! menu :
 After selecting <b>Joaktree Interactive Family Tree</b> in the menu types list, click on <b>Basic parameters for Joaktree</b> tab to see its options: 
 
 <img width="auto" height="400" alt="joaktree-interactive-options" src="https://github.com/user-attachments/assets/6ca91fff-a6a8-41d3-94ee-a7cb893d8cd0" />
+
+See [Interactive Family Tree View demo](https://www.conseilgouz.com/joaktree-graph)
