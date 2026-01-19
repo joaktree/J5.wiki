@@ -28,6 +28,6 @@ Interactive family tree view is called via a Joomla! menu :
 
 After selecting <b>Joaktree Interactive Family Tree</b> in the menu types list, click on <b>Basic parameters for Joaktree</b> tab to see its options: 
 
-<img width="1558" height="595" alt="joaktree-interactive-options" src="https://github.com/user-attachments/assets/657abc75-8d80-4ce5-bb6a-4b068d28f205" />
+<img width="auto" height="400" alt="joaktree-interactive-options" src="https://github.com/user-attachments/assets/657abc75-8d80-4ce5-bb6a-4b068d28f205" />
 
 See [Interactive Family Tree View demo](https://www.conseilgouz.com/joaktree-graph)
