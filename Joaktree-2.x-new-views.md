@@ -30,4 +30,4 @@ After selecting <b>Joaktree Interactive Family Tree</b> in the menu types list, 
 
 <img width="auto" height="400" alt="joaktree-interactive-options" src="https://github.com/user-attachments/assets/657abc75-8d80-4ce5-bb6a-4b068d28f205" />
 
-See [Interactive Family Tree View demo](https://www.conseilgouz.com/joaktree-graph)
+See [Interactive Family Tree View demo](https://www.conseilgouz.com/en/joaktree-graph)
