@@ -16,8 +16,10 @@ After selecting <b>Joaktree : Isotope view</b> in the menu types list, click on 
 
 <img width="auto" height="400" alt="joaktree-iso-options" src="https://github.com/user-attachments/assets/2b8e4442-2998-40e7-8152-195042e46552" />
 
+the result is:
+<img width="1473" height="558" alt="joaktree_iso_view" src="https://github.com/user-attachments/assets/84128505-a77f-4a47-b124-a93f021bcc77" />
 
-See [Isotope view demo](https://www.conseilgouz.com/joaktree-iso)
+See [Isotope view live demo](https://www.conseilgouz.com/joaktree-iso)
 
 ## Interactive family tree view
 
@@ -30,4 +32,7 @@ After selecting <b>Joaktree Interactive Family Tree</b> in the menu types list, 
 
 <img width="auto" height="400" alt="joaktree-interactive-options" src="https://github.com/user-attachments/assets/657abc75-8d80-4ce5-bb6a-4b068d28f205" />
 
-See [Interactive Family Tree View demo](https://www.conseilgouz.com/en/joaktree-graph)
+The result is 
+<img width="1780" height="899" alt="joaktree_tree_view" src="https://github.com/user-attachments/assets/ea26f284-d749-4b1e-aab7-d62c1d1c5168" />
+
+See [Interactive Family Tree View live demo](https://www.conseilgouz.com/en/joaktree-graph)
